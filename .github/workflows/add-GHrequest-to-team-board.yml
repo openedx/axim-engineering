@@ -35,7 +35,7 @@ jobs:
   tag_and_notify:
     runs-on: ubuntu-latest
     steps:
-      - run: gh issue comment $ISSUE --body "Thank you for your report! @openedx/axim-oncall is away for the holiday break. New requests will be triaged beginning 5 Jan, 2027. Happy New Year!"
+      - run: gh issue comment $ISSUE --body "Thank you for your report! @openedx/axim-oncall will triage within a business day. Simple requests usually take 2-3 business days to resolve; more complex requests could take longer."
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           ISSUE: ${{ github.event.issue.html_url }}
